@@ -1,7 +1,7 @@
 :root {
   --Principal: #171111;
   --White: #faf5f5;
-  --BordesyTitulos: #f58f0a;
+  --BordesyTitulos: #d8604b;
 }
 
 * {
@@ -491,6 +491,14 @@ main {
 
   font-size: 1.2rem;
   font-weight: 900;
+}
+
+form{
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
 }
 
 /* =========================
