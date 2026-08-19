@@ -33,3 +33,21 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'  # or your preferred Node.js version
+          cache: 'npm'  # or 'yarn'/'pnpm'/'bun' depending on your package manager
+
+      - name: Build Astro site
+        uses: withastro/action@v3
