@@ -3,16 +3,13 @@
   --White: #faf5f5;
   --BordesyTitulos: #d8604b;
 }
-
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-
 html {
   scroll-behavior: smooth;
-
   font-family:
     system-ui,
     -apple-system,
@@ -26,11 +23,9 @@ html {
     "Helvetica Neue",
     sans-serif;
 }
-
 body {
   width: 100%;
   min-height: 100vh;
-
   background: var(--Principal);
   color: var(--White);
 }
@@ -38,95 +33,65 @@ body {
 a {
   color: inherit;
 }
-
 /* =========================
    HEADER
 ========================= */
-
 .header {
   position: fixed;
-
   top: 0;
   left: 0;
-
   z-index: 100;
-
   width: 100%;
-
   padding: 25px 6%;
-
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
-
 .logo {
   color: var(--White);
-
   font-size: 1.1rem;
   font-weight: 900;
-
   text-decoration: none;
   letter-spacing: 1px;
 }
-
 .logo span {
   color: var(--BordesyTitulos);
 }
-
 .header-button {
   width: 35px;
   height: 35px;
-
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-
   padding: 5px 0;
-
   background: none;
   border: none;
-
   cursor: pointer;
-
   z-index: 101;
 }
-
 .header-button .linea {
   width: 100%;
   height: 3px;
-
   background: var(--White);
-
   border-radius: 3px;
-
   transition: 0.3s;
 }
-
 /* =========================
    MENU
 ========================= */
-
 .Menu {
   position: fixed;
-
   inset: 0;
-
   z-index: 99;
-
   width: 100vw;
   height: 100vh;
-
   display: flex;
   align-items: center;
   justify-content: center;
-
   background: var(--Principal);
-
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-
   transition:
     opacity 0.3s ease-in-out,
     visibility 0.3s ease-in-out;
@@ -137,41 +102,29 @@ a {
   visibility: visible;
   pointer-events: auto;
 }
-
 .Menu ul {
   list-style: none;
-
   padding: 0;
   margin: 0;
-
   text-align: center;
 }
-
 .Menu li {
   margin: 20px 0;
 }
-
 .Menu a {
   color: var(--White);
-
   text-transform: uppercase;
-
   font-size: clamp(2rem, 6vw, 4rem);
   font-weight: 900;
-
   text-decoration: none;
-
   transition:
     color 0.3s ease,
     transform 0.3s ease;
 }
-
 .Menu a:hover {
   color: var(--BordesyTitulos);
-
   transform: translateX(10px);
 }
-
 /* =========================
    MAIN
 ========================= */
@@ -186,176 +139,123 @@ main {
 
 .hero {
   min-height: 100vh;
-
   padding: 150px 6% 80px;
-
   display: flex;
   align-items: center;
-
   background: linear-gradient(
     90deg,
     rgba(23, 17, 17, 1) 0%,
     rgba(23, 17, 17, 0.85) 50%,
     rgba(23, 17, 17, 0.5) 100%
   );
-
   position: relative;
 }
-
 .hero-content {
   max-width: 850px;
 }
-
 .eyebrow {
   margin-bottom: 20px;
-
   color: var(--BordesyTitulos);
-
   font-size: 0.85rem;
   font-weight: 900;
-
   letter-spacing: 4px;
 }
-
 .hero h1 {
   color: var(--White);
-
   font-size: clamp(3rem, 9vw, 8rem);
-
   line-height: 0.9;
-
   font-weight: 900;
-
   letter-spacing: -4px;
 }
-
 .hero h1 span {
   color: var(--BordesyTitulos);
 }
-
 .hero-text {
   max-width: 550px;
-
   margin: 35px 0;
-
   color: #d8d0d0;
-
   font-size: 1.1rem;
   line-height: 1.7;
 }
-
 /* =========================
    BOTONES
 ========================= */
-
 .button {
   display: inline-block;
-
   padding: 16px 25px;
-
   background: var(--BordesyTitulos);
   color: var(--Principal);
-
   font-weight: 900;
-
   text-decoration: none;
-
   border: 2px solid var(--BordesyTitulos);
-
   transition:
     background 0.3s,
     color 0.3s,
     transform 0.3s;
 }
-
 .button:hover {
   background: transparent;
   color: var(--BordesyTitulos);
-
   transform: translateY(-3px);
 }
-
 .button-outline {
   background: transparent;
   color: var(--BordesyTitulos);
 }
-
 .button-outline:hover {
   background: var(--BordesyTitulos);
   color: var(--Principal);
 }
-
 .button-dark {
   background: var(--Principal);
   color: var(--White);
-
   border-color: var(--Principal);
 }
-
 .button-dark:hover {
   background: var(--White);
   color: var(--Principal);
-
   border-color: var(--White);
 }
-
 /* =========================
    SECCIONES
 ========================= */
-
 .section {
   width: 100%;
-
   padding: 110px 6%;
 }
-
 .section-header {
   max-width: 700px;
-
   margin-bottom: 60px;
 }
-
 .section-header h2,
 .about h2,
 .contact h2 {
   font-size: clamp(2.5rem, 6vw, 5rem);
-
   line-height: 0.95;
-
   font-weight: 900;
 }
-
 .section-header h2 span,
 .about h2 span,
 .contact h2 span {
   color: var(--BordesyTitulos);
 }
-
 .section-header > p:last-child {
   margin-top: 25px;
-
   color: #8f8585;
-
   line-height: 1.7;
 }
-
 /* =========================
    SERVICIOS
 ========================= */
-
 .services {
   background: var(--White);
   color: var(--Principal);
 }
-
 .services-grid {
   display: grid;
-
   grid-template-columns: repeat(2, 1fr);
-
   gap: 20px;
 }
-
 .service-card {
   min-height: 280px;
   padding: 35px;
@@ -364,11 +264,9 @@ main {
   border-top: 4px solid var(--BordesyTitulos);
   transition: transform 0.3s;
 }
-
 .service-card:hover {
   transform: translateY(-8px);
 }
-
 .service-number {
   display: block;
   margin-bottom: 50px;
@@ -376,63 +274,48 @@ main {
   font-size: 1rem;
   font-weight: 900;
 }
-
 .service-card h3 {
   margin-bottom: 15px;
-
   font-size: 1.6rem;
 }
-
 .service-card p {
   max-width: 450px;
-
   color: #bdb4b4;
-
   line-height: 1.7;
 }
-
-
 /* =========================
    UBICACIÓN
 ========================= */
-
 .location {
   background: var(--White);
   color: var(--Principal);
 }
-
 .location-container {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 40px;
 }
-
 .location-info {
   display: flex;
   flex-direction: column;
   gap: 35px;
 }
-
 .location-item {
   display: flex;
   gap: 20px;
 }
-
 .location-item > span {
   font-size: 1.5rem;
 }
-
 .location-item h3 {
   margin-bottom: 8px;
   font-size: 1rem;
   color: var(--BordesyTitulos);
 }
-
 .location-item p {
   margin-bottom: 10px;
   line-height: 1.7;
 }
-
 .map-placeholder {
   min-height: 400px;
   display: flex;
@@ -441,129 +324,157 @@ main {
   justify-content: center;
   background: var(--Principal);
   border-top: 4px solid var(--BordesyTitulos);
-  transition: transform .5s ease-in-out;
+  transition: transform 0.5s ease-in-out;
   color: var(--White);
 }
-
-.map-placeholder:hover{
+.map-placeholder:hover {
   transform: translateY(-8px);
 }
-
 /* =========================
    CONTACTO
 ========================= */
-
 .contact {
   padding: 130px 6%;
   text-align: center;
   background: var(--BordesyTitulos);
   color: var(--Principal);
 }
-
 .contact .eyebrow {
   color: var(--Principal);
 }
-
 .contact h2 span {
   color: var(--White);
 }
-
 .contact-content > p:not(.eyebrow):not(.phone) {
   max-width: 600px;
-
   margin: 30px auto;
-
   line-height: 1.7;
 }
-
 .contact-buttons {
   display: flex;
-
   justify-content: center;
-
   gap: 15px;
-
   margin-top: 35px;
 }
-
 .phone {
   margin-top: 30px;
-
   font-size: 1.2rem;
   font-weight: 900;
 }
-
+.separador{
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 2rem;
+  
+}
+.separador span{
+  color: var(--White);
+}
+/* =========================
+   FORMULARIO
+========================= */
 form{
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 1rem;
-}
+  justify-content: center;
+max-width: 700px;
+margin: auto;
+gap: 1rem;
+padding: 2rem;
 
+}
+form label {
+  font-weight: 600;
+  color: var(--White);
+  margin-top: 0.5rem;
+}
+form input,form select, form textarea{
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid #8f8585;
+  background: var(--Principal);
+  color: var(--White);
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+form textarea{
+  resize: vertical;
+  min-height: 140px;
+}
+button{
+  width: 70%;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: var(--Principal);
+  color: var(--White);
+  font-size: 1rem;
+  transition: 0.3s;
+  margin-top: 1rem;
+}
+button:hover{
+ background: var(--White);
+ color: var(--BordesyTitulos);
+ 
+}/* =========================
+   PREGUNTAS
+========================= */
+details summary{
+color: var(--BordesyTitulos);
+font-size: clamp(1.5rem ,3vw,3rem);
+}
+details p{
+  margin-top: 1rem;
+  font-size: clamp(1rem,2vw,1.5rem);
+}
 /* =========================
    FOOTER
 ========================= */
 
 .footer {
   padding: 50px 6%;
-
   text-align: center;
-
   background: var(--Principal);
-
   color: #8f8585;
 }
-
 .footer-logo {
   margin-bottom: 15px;
-
   color: var(--White);
-
   font-size: 1.2rem;
   font-weight: 900;
 }
-
 .footer-logo span {
   color: var(--BordesyTitulos);
 }
-
 .footer p {
   margin-top: 8px;
 }
-
 /* =========================
    RESPONSIVE
 ========================= */
-
 @media (max-width: 768px) {
   .header {
     padding: 20px 5%;
   }
-
   .hero {
     padding: 130px 5% 70px;
   }
-
   .hero h1 {
     letter-spacing: -2px;
   }
-
   .section {
     padding: 80px 5%;
   }
-
   .services-grid {
     grid-template-columns: 1fr;
   }
-
   .service-card {
     min-height: auto;
   }
-
   .about {
     grid-template-columns: 1fr;
-
     gap: 50px;
   }
   .location-container {

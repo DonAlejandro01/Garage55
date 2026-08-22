@@ -3,8 +3,9 @@
 ---
 
 <form action="">
-    <label>Nombre: <input type="text" name="persona" id="persona"></label>
-
+    <label>Tu Nombre: </label>
+    <input type="text" name="persona" id="persona" placeholder="Su nombre, por favor">
+    <label>¿Que marca es su auto?   </label>
     <select name="modelos" id="modelos">
         <option value="">Escoge su modelo</option>
         <option value="Chevrolet">Chevrolet</option>
@@ -12,8 +13,15 @@
         <option value="Kia">Kia</option>
         <option value="Toyota">Toyota</option>
         <option value="Suzuki">Suzuki</option>
+        <option value="Nissan">Nissan</option>
+        <option value="Peugeot">Peugeot</option>
+        <option value="MG">MG</option>
+        <option value="Changan">Changan</option>
+        <option value="Chery">Chery</option>
     </select>
-    
-    <label>Año modelo <input type="number" name="añoAuto" id="añoAuto"></label>
-    <input type="text"   placeholder="¿Que problema tienes con su auto?">
+    <label>Año modelo</label>
+    <input type="number" name="añoAuto" id="añoAuto" placeholder="Año de su auto">
+    <label>Describe tu problema</label>
+    <textarea name="Desc-Problema" id="Desc-Problema"></textarea>
+    <button type="submit">Enviar Mensaje</button>
 </form>

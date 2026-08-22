@@ -3,6 +3,7 @@ import "../style/GlobalStyles.css";
 import ServiCard from "../Components/services-card.astro";
 import HeaderSection from "../Components/header-sections.astro";
 import FormularioContacto from "../Components/form.astro";
+import FQ from "../Components/detaills.astro"
 ---
 
 <!doctype html>
@@ -71,26 +72,50 @@ import FormularioContacto from "../Components/form.astro";
           <a href="#contacto" class="button"> AGENDAR SERVICIO </a>
         </div>
       </section>
-
       <!-- SERVICIOS -->
       <section class="section services" id="servicios">
-        <HeaderSection headerSubTitle="LO QUE HACEMOS" headerTitle="NUESTROS SERVICIOS" SubSubTitle="Soluciones mecánicas para mantener tu vehículo en las mejores
-            condiciones." />
+        <HeaderSection
+          headerSubTitle="LO QUE HACEMOS"
+          headerTitle="NUESTROS SERVICIOS"
+          SubSubTitle="Soluciones mecánicas para mantener tu vehículo en las mejores
+            condiciones."
+        />
 
         <div class="services-grid">
-        <ServiCard serviNumber="01" serviTitle="MANTENCIÓN" serviDescrip="Mantención preventiva y periódica para prolongar la vida útil de tu vehículo."/> 
-        <ServiCard serviNumber="02" serviTitle="FRENOS" serviDescrip="Revisión y cambio de pastillas, discos y componentes del sistema."/> 
-        <ServiCard serviNumber="03" serviTitle="DIAGNÓSTICO" serviDescrip="Detectamos fallas y te explicamos qué necesita realmente tu vehículo."/> 
-        <ServiCard serviNumber="04" serviTitle="CAMBIO DE ACEITE" serviDescrip="Cambio de aceite, filtros y revisión general del vehículo."/> 
-        <ServiCard serviNumber="05" serviTitle="MOTOR" serviDescrip="El corazon de tu auto en lo podemos arreglar nosotros"/> 
+          <ServiCard
+            serviNumber="01"
+            serviTitle="MANTENCIÓN"
+            serviDescrip="Mantención preventiva y periódica para prolongar la vida útil de tu vehículo."
+          />
+          <ServiCard
+            serviNumber="02"
+            serviTitle="FRENOS"
+            serviDescrip="Revisión y cambio de pastillas, discos y componentes del sistema."
+          />
+          <ServiCard
+            serviNumber="03"
+            serviTitle="DIAGNÓSTICO"
+            serviDescrip="Detectamos fallas y te explicamos qué necesita realmente tu vehículo."
+          />
+          <ServiCard
+            serviNumber="04"
+            serviTitle="CAMBIO DE ACEITE"
+            serviDescrip="Cambio de aceite, filtros y revisión general del vehículo."
+          />
+          <ServiCard
+            serviNumber="05"
+            serviTitle="MOTOR"
+            serviDescrip="El corazon de tu auto en lo podemos arreglar nosotros"
+          />
         </div>
       </section>
-
-        
-
       <!-- UBICACIÓN -->
       <section class="section location" id="ubicacion">
-         <HeaderSection headerSubTitle="¿Donde nos ubicas?" headerTitle="NUESTRA UBICACIÓN Y HORARIO 🕐" SubSubTitle="Nuestro disposición y nuestra ubicación" />
+        <HeaderSection
+          headerSubTitle="¿Donde nos ubicas?"
+          headerTitle="NUESTRA UBICACIÓN Y HORARIO 🕐"
+          SubSubTitle="Nuestro disposición y nuestra ubicación"
+        />
         <div class="location-container">
           <div class="location-info">
             <div class="location-item">
@@ -104,37 +129,57 @@ import FormularioContacto from "../Components/form.astro";
                   Fin de semana<br />
                   Cerrado
                 </p>
+                <h3>METODOS PAGO</h3>
+                <ul>
+                  <li>Debito</li>
+                  <li>Credito</li>
+                  <li>Transferencia</li>
+                  <li>Efectivo</li>
+                </ul>
               </div>
             </div>
           </div>
 
           <div class="map-placeholder">
-           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d832.3173551748273!2d-70.77034710020507!3d-33.4422866078834!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662c3001bea2b9f%3A0x8b1541cbe9676bdf!2s55%20Garage!5e0!3m2!1ses-419!2scl!4v1786832321755!5m2!1ses-419!2scl" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d832.3173551748273!2d-70.77034710020507!3d-33.4422866078834!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9662c3001bea2b9f%3A0x8b1541cbe9676bdf!2s55%20Garage!5e0!3m2!1ses-419!2scl!4v1786832321755!5m2!1ses-419!2scl"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"></iframe>
           </div>
         </div>
       </section>
-
       <!-- CONTACTO -->
       <section class="contact" id="contacto">
         <div class="contact-content">
           <p class="eyebrow">¿NECESITAS AYUDA?</p>
-
           <h2>
             HABLEMOS SOBRE
             <span> TU VEHÍCULO.</span>
           </h2>
-
           <p>
             Cuéntanos qué problema tiene tu vehículo y coordinamos una hora.
           </p>
 
-
-        <p class="phone">
-          +56 9 1234 5678
-        </p>
-
+          <p class="phone">+56 9 1234 5678</p>
+          <p class="separador">Tambien puedes escribirnos <span>aca</span></p>
         </div>
+          <FormularioContacto/>
       </section>
+       <!-- PREGUNTAS FRECUENTES -->
+        <section class="section Preguntas" id="Preguntas">
+             <HeaderSection
+          headerSubTitle="¿Tienes preguntas?"
+          headerTitle="Preguntas y Respuestas"
+          SubSubTitle="Todo para que estes tranquilo"
+        />
+        <FQ summary="¿Que marcas trabajas?" respuesta="Trabajamos con todos los modelos sin miedo"/>
+        <FQ summary="¿Trabajamos con repuestos originales?" respuesta="Trabajamos acorde a tu presupuesto"/>
+        <FQ summary="¿Cuentan con servicio de emegencia?" respuesta="No, solo trabajamos con agenda "/>
+        </section>
     </main>
 
     <!-- FOOTER -->
@@ -146,8 +191,8 @@ import FormularioContacto from "../Components/form.astro";
       <p>Mantención · Diagnóstico · Reparación</p>
     </footer>
 
-	 <script>
-        import "../scripts/menu.js";
+    <script>
+      import "../scripts/menu.js";
     </script>
-    </body>
+  </body>
 </html>

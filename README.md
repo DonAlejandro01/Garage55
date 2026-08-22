@@ -6,11 +6,10 @@ El objetivo del proyecto es poder hacer una landing page para un taller mecánic
 Deberá responder a las siguientes preguntas:
  - ¿Que servicios ofrecen? ✅
  - ¿Cual es el horario de atención? ✅
- - ¿Metodos de pago? ❎
- - ¿Ubicacion del taller? ✅
- - Permitir agendar una cita para un servicio y guardarlo en google calendar. ❎
- - ¿Que tipo de autos reparan?  ❎
- - ¿Trabaja con repuestos originales o genéricos? ❎
- - ¿Que marcas de autos reparan? ❎
- - ¿Servicio de emergencia?❎
+ - ¿Metodos de pago? ✅
+ - ¿Ubicacion del taller?✅ 
+ - ¿Que tipo de autos reparan? ✅ 
+ - ¿Trabaja con repuestos originales o genéricos? ✅ 
+ - ¿Que marcas de autos reparan? ✅ 
+ - ¿Servicio de emergencia?✅ 
 
